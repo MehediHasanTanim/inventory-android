@@ -1,0 +1,39 @@
+gitignore
+# --- Android Studio / IntelliJ ---
+.idea/
+*.iml
+.gradle/
+local.properties
+captures/
+.externalNativeBuild/
+.cxx/
+*.hprof
+.DS_Store
+
+# --- Build Outputs ---
+build/
+*/build/
+bin/
+gen/
+
+# --- Kotlin/Java ---
+*.class
+out/
+
+# --- Android Specific ---
+# Keeps the local properties (SDK paths) out of the repo
+local.properties
+
+# Log files
+*.log
+
+# Keystore files (NEVER push your release keys to GitHub)
+*.jks
+*.keystore
+*.p12
+
+# Google Services configuration (Optional: exclude if you want to keep API keys private)
+# google-services.json
+
+# --- Proguard/R8 ---
+proguard/
